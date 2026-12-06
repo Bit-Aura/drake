@@ -770,8 +770,6 @@ async def lifespan(app: FastAPI):
 from fastapi.middleware.cors import CORSMiddleware
 from drake.proxy.api import app as api_app
 
-import utils.transport
-import utils.session
 # Initialize standard FastAPI app
 app = FastAPI(
     title="Dell Enterprise MCP Proxy API Server",
