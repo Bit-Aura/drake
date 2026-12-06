@@ -30,7 +30,6 @@ ENV/
 env/
 
 # IDEs and Editors
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -44,8 +43,6 @@ htmlcov/
 .tox/
 
 # Local Environment Variables
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -74,6 +71,4 @@ yarn-error.log*
 # Data files
 data/output/snapshots/
 data/governance.db
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
+config.bat
