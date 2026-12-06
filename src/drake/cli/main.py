@@ -163,8 +163,6 @@ def main() -> None:
     except Exception as e:
         import traceback
 
-import utils.transport
-import utils.session
         if "--debug" in sys.argv:
             traceback.print_exc()
         else:
